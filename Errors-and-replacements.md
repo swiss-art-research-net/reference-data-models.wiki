@@ -17,11 +17,14 @@ List of errors and replacements that can easily happen on the CRMPath in airtabl
 "6-->"
 (?<!\s)--> replace with ' -->'
 
-p vs P
-p(?=\d) replace with P
+'p' vs P
+p(?=\d) replace with 'P'
 
-→
-replace with -->
+'→'
+replace with '-->'
 
-dateTimeTime 
-replace with dateTime
+'dateTimeTime' 
+replace with 'dateTime'
+
+'time_span'
+replace with 'time-span'
